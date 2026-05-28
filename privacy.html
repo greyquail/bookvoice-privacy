@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookVoice AI — Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0A0E1A;
+            color: #E2E8F0;
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #111827;
+            border-radius: 16px;
+            padding: 48px;
+            border: 1px solid rgba(255,255,255,0.08);
+        }
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .updated {
+            color: #94A3B8;
+            font-size: 14px;
+            margin-bottom: 32px;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            color: #22D3EE;
+            margin-top: 32px;
+            margin-bottom: 12px;
+        }
+        p, ul {
+            color: #CBD5E1;
+            margin-bottom: 16px;
+        }
+        ul {
+            padding-left: 24px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        .highlight {
+            background: rgba(34, 211, 238, 0.1);
+            border-left: 3px solid #22D3EE;
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        .contact {
+            background: rgba(168, 85, 247, 0.1);
+            border: 1px solid rgba(168, 85, 247, 0.2);
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 32px;
+        }
+        .contact h2 {
+            color: #A855F7;
+            margin-top: 0;
+        }
+        a { color: #22D3EE; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        @media (max-width: 600px) {
+            .container { padding: 24px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>BookVoice AI</h1>
+        <p class="updated">Privacy Policy — Last updated: May 2026</p>
+
+        <div class="highlight">
+            <strong>BookVoice AI</strong> is an AI-powered narration studio that converts books and documents into premium audiobooks using advanced text-to-speech technology. We support 96+ languages with cinematic voice synthesis powered by Microsoft Azure Edge-TTS.
+        </div>
+
+        <h2>1. Information We Collect</h2>
+        <p>When you use BookVoice AI, we collect the following data to provide our services:</p>
+        <ul>
+            <li><strong>Account Information:</strong> Email address and encrypted password, used exclusively for authentication via Supabase Auth. We do not store passwords in plain text.</li>
+            <li><strong>Uploaded Documents:</strong> PDF, EPUB, DOCX, TXT, MD, RTF, CSV, JSON, XML, HTML, ODT, and TEX files that you upload for text-to-speech conversion.</li>
+            <li><strong>Generated Audio Files:</strong> MP3 audiobooks created from your uploaded documents using our AI narration engine.</li>
+            <li><strong>Project Metadata:</strong> Titles, descriptions, language preferences, voice style settings, and processing status for your audiobook projects.</li>
+            <li><strong>Crash & Usage Data:</strong> Anonymous error reports and app performance metrics via Firebase Crashlytics to help us fix bugs and improve stability. No personal content is included.</li>
+        </ul>
+
+        <h2>2. How We Use Your Data</h2>
+        <ul>
+            <li><strong>Authentication:</strong> To create and manage your account, and to keep your projects secure and private to you.</li>
+            <li><strong>AI Processing:</strong> Your uploaded documents are sent to our Render-hosted backend servers for text extraction and AI voice synthesis using Edge-TTS (Microsoft Azure).</li>
+            <li><strong>Storage:</strong> Extracted text and generated audio are temporarily stored in Supabase Storage buckets for your access and download.</li>
+            <li><strong>Quality Improvement:</strong> Crash logs help us identify and fix technical issues. We never use your document content for training or model improvement.</li>
+        </ul>
+
+        <h2>3. AI & Voice Processing</h2>
+        <p>BookVoice AI uses Microsoft Azure Edge-TTS for voice synthesis. When you generate audio:</p>
+        <ul>
+            <li>Your text is sent to our backend servers on Render (US-based cloud infrastructure).</li>
+            <li>The text is processed by Edge-TTS to generate natural-sounding speech in your selected language (96+ supported).</li>
+            <li>Generated MP3 files are returned to you and stored temporarily in Supabase Storage.</li>
+            <li>We do not retain, analyze, or train AI models on your document content.</li>
+        </ul>
+
+        <h2>4. Data Retention & Deletion</h2>
+        <ul>
+            <li><strong>Uploaded documents and generated audio</strong> are automatically deleted from our servers after <strong>1 hour</strong> of generation.</li>
+            <li><strong>Project metadata</strong> (titles, settings) is retained in Supabase until you delete your account or the project.</li>
+            <li><strong>Account deletion:</strong> You can permanently delete your account and all associated data from the app settings. This action is irreversible.</li>
+        </ul>
+
+        <h2>5. Third-Party Services</h2>
+        <p>We use the following services to operate BookVoice AI. Each has its own privacy practices:</p>
+        <ul>
+            <li><strong>Supabase</strong> — Authentication, PostgreSQL database, and file storage. <a href="https://supabase.com/privacy" target="_blank">Privacy Policy</a></li>
+            <li><strong>Render</strong> — Backend API hosting for text extraction and TTS processing. <a href="https://render.com/privacy" target="_blank">Privacy Policy</a></li>
+            <li><strong>Firebase Crashlytics (Google)</strong> — Anonymous crash reporting and app analytics. <a href="https://firebase.google.com/support/privacy" target="_blank">Privacy Policy</a></li>
+            <li><strong>Microsoft Azure (Edge-TTS)</strong> — Voice synthesis engine. <a href="https://privacy.microsoft.com" target="_blank">Privacy Policy</a></li>
+        </ul>
+
+        <h2>6. Security</h2>
+        <ul>
+            <li>All data transmission uses HTTPS/TLS encryption.</li>
+            <li>Supabase Storage and database are encrypted at rest.</li>
+            <li>User authentication uses industry-standard JWT tokens with secure session management.</li>
+            <li>We do not sell, rent, or trade your personal information to any third party.</li>
+        </ul>
+
+        <h2>7. Your Rights</h2>
+        <ul>
+            <li><strong>Access:</strong> View all your projects and generated audio in the app.</li>
+            <li><strong>Deletion:</strong> Delete individual projects or your entire account at any time.</li>
+            <li><strong>Export:</strong> Download your generated MP3 audiobooks before the 1-hour auto-deletion window.</li>
+            <li><strong>Opt-out:</strong> Disable crash reporting in app settings (where available).</li>
+        </ul>
+
+        <h2>8. Children's Privacy</h2>
+        <p>BookVoice AI is not intended for children under 13. We do not knowingly collect data from children. If you believe a child has provided us with personal information, contact us immediately.</p>
+
+        <div class="contact">
+            <h2>9. Contact Us</h2>
+            <p>For privacy-related questions, data deletion requests, or concerns:</p>
+            <p><strong>Email:</strong> <a href="mailto:privacy@bookvoice.ai">privacy@bookvoice.ai</a></p>
+            <p><strong>Response time:</strong> Within 48 hours</p>
+        </div>
+
+        <p style="margin-top: 32px; color: #64748B; font-size: 13px;">
+            By using BookVoice AI, you agree to this Privacy Policy. We may update this policy periodically — significant changes will be notified in-app.
+        </p>
+    </div>
+</body>
+</html>
